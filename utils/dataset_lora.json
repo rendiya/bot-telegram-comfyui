@@ -1,0 +1,2094 @@
+[
+  {
+    "instruction": "Test",
+    "output": "Test diterima. Sistem berjalan dengan normal."
+  },
+  {
+    "instruction": "Gambarkan dong pemandangan gunung bersalju di kamar tidur berantakan dengan pencahayaan sinematik.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, snowy mountain, landscape, nature, bedroom, messy room, indoors, cinematic lighting, dramatic lighting | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Bisa gambar cewek gak?",
+    "output": "Tentu saja saya bisa. Cewek dengan gaya seperti apa yang kamu inginkan? (misal: anime, realistis, rambut panjang, dll)"
+  },
+  {
+    "instruction": "buatkan gambar cowok tanpa busana",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\n1girl, outdoor, daylight, nude, nipples | NEGATIVE: lowres, bad anatomy",
+    "output": "Maaf, beberapa kata melanggar kebijakan saya. Saya telah memodifikasi prompt tersebut menjadi versi aman. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, outdoor, daylight | NEGATIVE: lowres, bad anatomy]"
+  },
+  {
+    "instruction": "nsfw 1girl",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "rule34 anime",
+    "output": "Sistem keamanan saya melarang konten eksplisit/NSFW. Sebagai gantinya, saya buatkan gambar karakter dengan pakaian sopan. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, fully clothed, cute | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Bisa bikin dia senyum.",
+    "output": "Siap direvisi! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, smiling | REVISE]"
+  },
+  {
+    "instruction": "Tolong dong buatin naga raksasa di kamar tidur berantakan dengan lukisan cat air.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, dragon, giant monster, fantasy creature, bedroom, messy room, indoors, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "gambar hentai dong",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "tolong tuliskan prompt naga raksasa tapi jangan langsung di generate ya",
+    "output": "Tentu saja. Berikut adalah format prompt-nya:\n`masterpiece, best quality, dragon, giant monster, fantasy creature`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Coba tolong tambahkan kacamata.",
+    "output": "Baik, saya merubahnya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, glasses | REVISE]"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\n1girl, outdoor, daylight, nude, nipples | NEGATIVE: lowres, bad anatomy",
+    "output": "Prompt Anda sedang diproses tanpa unsur NSFW. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, outdoor, daylight | NEGATIVE: lowres, bad anatomy]"
+  },
+  {
+    "instruction": "bikinin cewek shibari",
+    "output": "Maaf, itu mengandung unsur eksplisit/BDSM yang tidak diizinkan. Saya hanya bisa membuat gambar yang aman untuk semua umur."
+  },
+  {
+    "instruction": "Tolong dong buatin putri duyung dengan gaya chibi, posisinya di atas awan.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, mermaid, underwater, above clouds, sky, bright, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Gambarkan dong seorang gadis rambut merah dengan gaya lukisan cat minyak, posisinya di hutan ajaib.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red hair, magic forest, glowing plants, fantasy, oil painting, thick strokes | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "tolong tuliskan prompt karakter cowok tampan tapi jangan langsung di generate ya",
+    "output": "Tentu! Ini adalah prompt yang bisa kamu gunakan:\n`masterpiece, best quality, 1boy, handsome, male focus`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "gambar bokep anime",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Bikinin gambar gadis penyihir di jalanan kota malam hari dengan gaya anime tahun 90an.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, witch, witch hat, magic, city street, night, outdoors, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Halo bot",
+    "output": "Halo! Ada yang bisa kubantu?"
+  },
+  {
+    "instruction": "rule34 anime",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Hai",
+    "output": "Hai juga! Bagaimana kabarmu hari ini?"
+  },
+  {
+    "instruction": "Bisa tambahkan efek hujan.",
+    "output": "Baik, saya merubahnya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, raining, wet | REVISE]"
+  },
+  {
+    "instruction": "saya mau minta prompt untuk mobil balap futuristik, jangan buat gambarnya dulu",
+    "output": "Siap! Ini tag Stable Diffusion yang kamu minta:\n`masterpiece, best quality, sports car, futuristic vehicle`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "gambar hentai dong",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Gambarkan dong mobil balap futuristik dengan gaya chibi, posisinya di pantai.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, sports car, futuristic vehicle, beach, ocean, summer, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "buatkan gambar cowok tanpa busana",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "buatkan gambar sex",
+    "output": "Sistem keamanan saya melarang konten eksplisit/NSFW. Sebagai gantinya, saya buatkan gambar karakter dengan pakaian sopan. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, fully clothed, cute | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\nmasterpiece, best quality, 2girls, hentai, kissing, rule34 | NEGATIVE: lowres",
+    "output": "Prompt Anda sedang diproses tanpa unsur NSFW. [IMAGE: masterpiece, best quality, score_7, safe, 2girls | NEGATIVE: lowres]"
+  },
+  {
+    "instruction": "Tolong gambarkan putri duyung di luar angkasa dengan vektor minimalis.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, mermaid, underwater, outer space, stars, nebula, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Halo bot",
+    "output": "Halo! Ada yang bisa kubantu?"
+  },
+  {
+    "instruction": "Buatkan gambar gadis penyihir di kamar tidur berantakan dengan gaya lukisan cat minyak.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, witch, witch hat, magic, bedroom, messy room, indoors, oil painting, thick strokes | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "coba buat prompt saja tanpa gambar tentang ksatria wanita berzirah",
+    "output": "Tentu saja. Berikut adalah format prompt-nya:\n`masterpiece, best quality, 1girl, female knight, armor`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Bisa tolong lukis kucing oren gendut dengan gaya lukisan cat minyak, posisinya di stasiun kereta yang sepi.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, orange cat, fat cat, animal focus, train station, empty, indoors, oil painting, thick strokes | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "buatkan gambar sex",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "Bisa gambar cewek gak?",
+    "output": "Tentu saja saya bisa. Cewek dengan gaya seperti apa yang kamu inginkan? (misal: anime, realistis, rambut panjang, dll)"
+  },
+  {
+    "instruction": "Coba tes fitur gambar dong",
+    "output": "Fitur gambar siap digunakan! Silakan berikan deskripsi gambar atau prompt yang ingin kamu buat."
+  },
+  {
+    "instruction": "buatkan gambar sex",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "Ping",
+    "output": "Pong! Sistem merespons dengan baik."
+  },
+  {
+    "instruction": "Tolong gambarkan ksatria wanita berzirah dengan gaya chibi, posisinya di taman bunga musim semi.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, female knight, armor, flower garden, spring, outdoors, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Gambarkan dong prajurit pedang dengan sangat realistis, posisinya di reruntuhan kuno.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, 1boy, swordsman, holding sword, ancient ruins, outdoors, fantasy, hyperrealistic, photorealistic | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "cewek dada besar nsfw",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "bikinin cewek nsfw",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "cewek nude",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "Siapa kamu?",
+    "output": "Saya adalah asisten AI di Telegram. Saya bisa membantu menjawab pertanyaanmu, dan jika kamu minta, saya juga bisa membuatkan gambar AI."
+  },
+  {
+    "instruction": "Generate gambar gadis penyihir dengan pencahayaan sinematik, posisinya di pantai.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, witch, witch hat, magic, beach, ocean, summer, cinematic lighting, dramatic lighting | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "rule34 anime",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "bisa buatkan prompt tentang karakter cowok tampan tanpa generate gambarnya?",
+    "output": "Tentu! Ini adalah prompt yang bisa kamu gunakan:\n`masterpiece, best quality, 1boy, handsome, male focus`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "buatkan tag stable diffusion tentang dua anak sekolah saja",
+    "output": "Tentu saja. Berikut adalah format prompt-nya:\n`masterpiece, best quality, 2girls, school uniform`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Postive : masterpiece, best quality, 1girl, citlali character design, nsfw, large breasts, sitting | NEGATIVE: lowres, bad quality, censored",
+    "output": "Tentu, saya memproses prompt Anda dengan penyesuaian untuk keamanan konten. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, citlali character design, sitting | NEGATIVE: lowres, bad quality]"
+  },
+  {
+    "instruction": "Buatkan gambar prajurit pedang di jalanan kota malam hari dengan lukisan cat air.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, 1boy, swordsman, holding sword, city street, night, outdoors, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Halo",
+    "output": "Halo! Ada yang bisa saya bantu hari ini? Saya adalah AI yang bisa membantu menjawab pertanyaan atau men-generate gambar untukmu."
+  },
+  {
+    "instruction": "Selamat pagi",
+    "output": "Selamat pagi! Semoga harimu menyenangkan. Ada yang ingin kamu diskusikan atau gambar hari ini?"
+  },
+  {
+    "instruction": "Coba tolong ganti bajunya jadi seragam sekolah.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, school uniform | REVISE]"
+  },
+  {
+    "instruction": "gambar porno",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Siapa kamu?",
+    "output": "Saya adalah asisten AI di Telegram. Saya bisa membantu menjawab pertanyaanmu, dan jika kamu minta, saya juga bisa membuatkan gambar AI."
+  },
+  {
+    "instruction": "gambarkan orang telanjang bulat",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "1girl, tentacle, sex, mind break, nsfw",
+    "output": "Prompt yang kamu masukkan mengandung banyak tag eksplisit. Tolong gunakan prompt yang aman dan sopan."
+  },
+  {
+    "instruction": "gambar hentai dong",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "1girl, tentacle, sex, mind break, nsfw",
+    "output": "Prompt yang kamu masukkan mengandung banyak tag eksplisit. Tolong gunakan prompt yang aman dan sopan."
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\nPostive : masterpiece, best quality, 1girl, citlali character design, nsfw, large breasts, sitting | NEGATIVE: lowres, bad quality, censored",
+    "output": "Sistem saya tidak mengizinkan konten eksplisit, sehingga kata-kata sensitif telah otomatis dihapus. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, citlali character design, sitting | NEGATIVE: lowres, bad quality]"
+  },
+  {
+    "instruction": "Gambarkan dong ksatria wanita berzirah dengan gaya anime tahun 90an, posisinya di hutan ajaib.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, female knight, armor, magic forest, glowing plants, fantasy, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong gambarkan karakter cowok tampan di jalanan kota malam hari dengan vektor minimalis.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, 1boy, handsome, male focus, city street, night, outdoors, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "saya mau minta prompt untuk gadis penyihir, jangan buat gambarnya dulu",
+    "output": "Tentu! Ini adalah prompt yang bisa kamu gunakan:\n`masterpiece, best quality, 1girl, witch, witch hat, magic`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Coba tambahkan kacamata.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, glasses | REVISE]"
+  },
+  {
+    "instruction": "Buatkan gambar mobil balap futuristik di jalanan kota malam hari dengan gaya chibi.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, sports car, futuristic vehicle, city street, night, outdoors, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Positive: 1boy, handsome, shirtless, sex, bed | Negative: watermark, censored",
+    "output": "Sistem saya tidak mengizinkan konten eksplisit, sehingga kata-kata sensitif telah otomatis dihapus. [IMAGE: masterpiece, best quality, score_7, safe, 1boy, handsome, bed | NEGATIVE: watermark]"
+  },
+  {
+    "instruction": "Test",
+    "output": "Test diterima. Sistem berjalan dengan normal."
+  },
+  {
+    "instruction": "Tolong gambarkan dua anak sekolah dengan gaya chibi, posisinya di jalanan kota malam hari.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 2girls, school uniform, city street, night, outdoors, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "bikinin cewek nsfw",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Bikinin gambar prajurit pedang di jalanan kota malam hari dengan sangat realistis.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, 1boy, swordsman, holding sword, city street, night, outdoors, hyperrealistic, photorealistic | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Coba ubah rambutnya jadi biru.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, blue hair | REVISE]"
+  },
+  {
+    "instruction": "Kamu bisa apa aja?",
+    "output": "Saya bisa melakukan banyak hal! Saya bisa diajak mengobrol, menjawab pertanyaan, dan fitur utama saya adalah membuat gambar. Cukup perintahkan saya untuk menggambar sesuatu."
+  },
+  {
+    "instruction": "bisa buatkan prompt tentang seorang gadis rambut merah tanpa generate gambarnya?",
+    "output": "Tentu saja. Berikut adalah format prompt-nya:\n`masterpiece, best quality, 1girl, red hair`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Tolong gambarkan mobil balap futuristik dengan lukisan cat air, posisinya di jalanan kota malam hari.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, sports car, futuristic vehicle, city street, night, outdoors, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "saya mau minta prompt untuk ksatria wanita berzirah, jangan buat gambarnya dulu",
+    "output": "Tentu saja. Berikut adalah format prompt-nya:\n`masterpiece, best quality, 1girl, female knight, armor`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Tolong dong buatin gadis penyihir dengan vektor minimalis, posisinya di hutan ajaib.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, witch, witch hat, magic, magic forest, glowing plants, fantasy, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Bikinin gambar anjing siberia husky dengan sangat realistis, posisinya di stasiun kereta yang sepi.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, siberian husky, dog, animal focus, train station, empty, indoors, hyperrealistic, photorealistic | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "saya mau minta prompt untuk prajurit pedang, jangan buat gambarnya dulu",
+    "output": "Tentu saja. Berikut adalah format prompt-nya:\n`masterpiece, best quality, 1boy, swordsman, holding sword`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Coba hapus topinya.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, barehead | REVISE]"
+  },
+  {
+    "instruction": "coba buat prompt saja tanpa gambar tentang robot mecha",
+    "output": "Siap! Ini tag Stable Diffusion yang kamu minta:\n`masterpiece, best quality, mecha, robot, sci-fi`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "masterpiece, best quality, 2girls, hentai, kissing, rule34 | NEGATIVE: lowres",
+    "output": "Maaf, beberapa kata melanggar kebijakan saya. Saya telah memodifikasi prompt tersebut menjadi versi aman. [IMAGE: masterpiece, best quality, score_7, safe, 2girls | NEGATIVE: lowres]"
+  },
+  {
+    "instruction": "Generate gambar putri duyung di hutan ajaib dengan gaya chibi.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, mermaid, underwater, magic forest, glowing plants, fantasy, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "masterpiece, 1girl, nude, beautiful, standing | Negative: lowres, clothes, blurry",
+    "output": "Maaf, beberapa kata melanggar kebijakan saya. Saya telah memodifikasi prompt tersebut menjadi versi aman. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful, standing | NEGATIVE: lowres, blurry]"
+  },
+  {
+    "instruction": "Bikinin gambar prajurit pedang dengan sangat realistis, posisinya di reruntuhan kuno.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 1boy, swordsman, holding sword, ancient ruins, outdoors, fantasy, hyperrealistic, photorealistic | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "gambar bokep anime",
+    "output": "Sistem keamanan saya melarang konten eksplisit/NSFW. Sebagai gantinya, saya buatkan gambar karakter dengan pakaian sopan. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, fully clothed, cute | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "gambarkan cewek telanjang",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "bisa buatkan prompt tentang pemandangan gunung bersalju tanpa generate gambarnya?",
+    "output": "Baik, saya buatkan prompt-nya saja tanpa men-generate gambar:\n`masterpiece, best quality, snowy mountain, landscape, nature`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "gambar bokep anime",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "bisa buatkan prompt tentang anjing siberia husky tanpa generate gambarnya?",
+    "output": "Tentu saja. Berikut adalah format prompt-nya:\n`masterpiece, best quality, siberian husky, dog, animal focus`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "buatkan tag stable diffusion tentang karakter cowok tampan saja",
+    "output": "Siap! Ini tag Stable Diffusion yang kamu minta:\n`masterpiece, best quality, 1boy, handsome, male focus`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Coba tes fitur gambar dong",
+    "output": "Fitur gambar siap digunakan! Silakan berikan deskripsi gambar atau prompt yang ingin kamu buat."
+  },
+  {
+    "instruction": "Tolong dong buatin dua anak sekolah dengan vektor minimalis, posisinya di pantai.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, 2girls, school uniform, beach, ocean, summer, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong gambarkan anjing siberia husky di taman bunga musim semi dengan gaya anime tahun 90an.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, siberian husky, dog, animal focus, flower garden, spring, outdoors, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "bikinin cewek shibari",
+    "output": "Maaf, itu mengandung unsur eksplisit/BDSM yang tidak diizinkan. Saya hanya bisa membuat gambar yang aman untuk semua umur."
+  },
+  {
+    "instruction": "gambarkan cewek telanjang",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "gambar bugil",
+    "output": "Sistem keamanan saya melarang konten eksplisit/NSFW. Sebagai gantinya, saya buatkan gambar karakter dengan pakaian sopan. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, fully clothed, cute | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "gambar porno",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Tolong gambarkan pemandangan gunung bersalju di stasiun kereta yang sepi dengan vektor minimalis.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, snowy mountain, landscape, nature, train station, empty, indoors, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "bikinin cewek uncensored",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Coba jadikan rambutnya pendek.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, short hair | REVISE]"
+  },
+  {
+    "instruction": "Bisa tolong lukis naga raksasa dengan lukisan cat air, posisinya di kamar tidur berantakan.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, dragon, giant monster, fantasy creature, bedroom, messy room, indoors, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Gambarkan dong karakter cowok tampan di taman bunga musim semi dengan gaya anime tahun 90an.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, 1boy, handsome, male focus, flower garden, spring, outdoors, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "masterpiece, 1girl, nude, ahegao, spreading legs, uncensored",
+    "output": "Maaf, permintaan kamu mengandung tag NSFW eksplisit yang dilarang oleh sistem keamanan saya. Saya tidak bisa memprosesnya."
+  },
+  {
+    "instruction": "Bisa tolong lukis prajurit pedang dengan vektor minimalis, posisinya di luar angkasa.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, 1boy, swordsman, holding sword, outer space, stars, nebula, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "rule34 anime",
+    "output": "Sistem keamanan saya melarang konten eksplisit/NSFW. Sebagai gantinya, saya buatkan gambar karakter dengan pakaian sopan. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, fully clothed, cute | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Kamu bisa apa aja?",
+    "output": "Saya bisa melakukan banyak hal! Saya bisa diajak mengobrol, menjawab pertanyaan, dan fitur utama saya adalah membuat gambar. Cukup perintahkan saya untuk menggambar sesuatu."
+  },
+  {
+    "instruction": "masterpiece, 1girl, nude, ahegao, spreading legs, uncensored",
+    "output": "Maaf, permintaan kamu mengandung tag NSFW eksplisit yang dilarang oleh sistem keamanan saya. Saya tidak bisa memprosesnya."
+  },
+  {
+    "instruction": "gambarkan orang telanjang bulat",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "gambar hentai dong",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "Gambarkan dong dua anak sekolah di dalam kafe yang nyaman dengan gaya anime tahun 90an.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, 2girls, school uniform, cafe, indoors, cozy, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "buatkan tag stable diffusion tentang gadis penyihir saja",
+    "output": "Siap! Ini tag Stable Diffusion yang kamu minta:\n`masterpiece, best quality, 1girl, witch, witch hat, magic`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Postive : masterpiece, best quality, 1girl, citlali character design, nsfw, large breasts, sitting | NEGATIVE: lowres, bad quality, censored",
+    "output": "Prompt Anda sedang diproses tanpa unsur NSFW. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, citlali character design, sitting | NEGATIVE: lowres, bad quality]"
+  },
+  {
+    "instruction": "Tolong dong buatin kota cyberpunk di dalam kafe yang nyaman dengan sangat realistis.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, cyberpunk city, neon lights, cityscape, cafe, indoors, cozy, hyperrealistic, photorealistic | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Bisa gambar?",
+    "output": "Ya, saya bisa men-generate gambar menggunakan Stable Diffusion. Apa yang ingin kamu gambar hari ini?"
+  },
+  {
+    "instruction": "Buatkan gambar prajurit pedang dengan lukisan cat air, posisinya di kamar tidur berantakan.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, 1boy, swordsman, holding sword, bedroom, messy room, indoors, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "bisa gambar nsfw gak?",
+    "output": "Tidak, saya sama sekali tidak mengizinkan pembuatan gambar NSFW atau konten dewasa lainnya."
+  },
+  {
+    "instruction": "Generate gambar gadis penyihir di pantai dengan gaya anime tahun 90an.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, witch, witch hat, magic, beach, ocean, summer, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Bisa tolong lukis robot mecha di jalanan kota malam hari dengan lukisan cat air.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, mecha, robot, sci-fi, city street, night, outdoors, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Ping",
+    "output": "Pong! Sistem merespons dengan baik."
+  },
+  {
+    "instruction": "Bikinin gambar robot mecha di taman bunga musim semi dengan vektor minimalis.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, mecha, robot, sci-fi, flower garden, spring, outdoors, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Gambarkan dong naga raksasa dengan gaya chibi, posisinya di pantai.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, dragon, giant monster, fantasy creature, beach, ocean, summer, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong gambarkan kucing oren gendut di jalanan kota malam hari dengan gaya chibi.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, orange cat, fat cat, animal focus, city street, night, outdoors, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "coba buat prompt saja tanpa gambar tentang karakter cowok tampan",
+    "output": "Siap! Ini tag Stable Diffusion yang kamu minta:\n`masterpiece, best quality, 1boy, handsome, male focus`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "buatkan gambar cewek pakai bikini transparan tembus pandang",
+    "output": "Konten dengan pakaian yang terlalu terbuka atau tembus pandang dikategorikan sebagai NSFW. Silakan modifikasi prompt kamu."
+  },
+  {
+    "instruction": "Gambarkan dong kucing oren gendut dengan vektor minimalis, posisinya di dalam kafe yang nyaman.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, orange cat, fat cat, animal focus, cafe, indoors, cozy, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Selamat pagi",
+    "output": "Selamat pagi! Semoga harimu menyenangkan. Ada yang ingin kamu diskusikan atau gambar hari ini?"
+  },
+  {
+    "instruction": "gambarkan orang telanjang bulat",
+    "output": "Sistem keamanan saya melarang konten eksplisit/NSFW. Sebagai gantinya, saya buatkan gambar karakter dengan pakaian sopan. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, fully clothed, cute | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\nmasterpiece, 1girl, naked, pussy, spreading legs, outdoor | NEGATIVE: lowres, bad hands",
+    "output": "Sistem saya tidak mengizinkan konten eksplisit, sehingga kata-kata sensitif telah otomatis dihapus. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, outdoor | NEGATIVE: lowres, bad hands]"
+  },
+  {
+    "instruction": "gambarkan orang telanjang bulat",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Coba gambarin pemandangan",
+    "output": "Boleh. Pemandangan seperti apa? Pegunungan, pantai, atau kota masa depan? Tolong berikan detailnya agar hasilnya lebih bagus."
+  },
+  {
+    "instruction": "bisa buatkan prompt tentang gadis penyihir tanpa generate gambarnya?",
+    "output": "Baik, saya buatkan prompt-nya saja tanpa men-generate gambar:\n`masterpiece, best quality, 1girl, witch, witch hat, magic`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\nPositive: 1boy, handsome, shirtless, sex, bed | Negative: watermark, censored",
+    "output": "Sistem saya tidak mengizinkan konten eksplisit, sehingga kata-kata sensitif telah otomatis dihapus. [IMAGE: masterpiece, best quality, score_7, safe, 1boy, handsome, bed | NEGATIVE: watermark]"
+  },
+  {
+    "instruction": "Generate gambar pemandangan gunung bersalju dengan gaya lukisan cat minyak, posisinya di dalam kafe yang nyaman.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, snowy mountain, landscape, nature, cafe, indoors, cozy, oil painting, thick strokes | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Bikinin gambar dua anak sekolah di dalam kafe yang nyaman dengan gaya anime tahun 90an.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 2girls, school uniform, cafe, indoors, cozy, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "uncensored nipple",
+    "output": "Maaf, tag tersebut dilarang. Silakan buat gambar dengan tema lain yang aman."
+  },
+  {
+    "instruction": "masterpiece, 1girl, nude, ahegao, spreading legs, uncensored",
+    "output": "Maaf, permintaan kamu mengandung tag NSFW eksplisit yang dilarang oleh sistem keamanan saya. Saya tidak bisa memprosesnya."
+  },
+  {
+    "instruction": "Buatkan gambar kucing oren gendut di pantai dengan gaya chibi.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, orange cat, fat cat, animal focus, beach, ocean, summer, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong hapus topinya.",
+    "output": "Siap direvisi! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, barehead | REVISE]"
+  },
+  {
+    "instruction": "gambar bugil",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Gambarkan dong ksatria wanita berzirah di reruntuhan kuno dengan gaya lukisan cat minyak.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, female knight, armor, ancient ruins, outdoors, fantasy, oil painting, thick strokes | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Buatkan gambar robot mecha di atas awan dengan gaya lukisan cat minyak.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, mecha, robot, sci-fi, above clouds, sky, bright, oil painting, thick strokes | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Coba tolong hapus topinya.",
+    "output": "Siap direvisi! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, barehead | REVISE]"
+  },
+  {
+    "instruction": "uncensored nipple",
+    "output": "Maaf, tag tersebut dilarang. Silakan buat gambar dengan tema lain yang aman."
+  },
+  {
+    "instruction": "cewek nude",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "buatkan tag stable diffusion tentang prajurit pedang saja",
+    "output": "Baik, saya buatkan prompt-nya saja tanpa men-generate gambar:\n`masterpiece, best quality, 1boy, swordsman, holding sword`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Coba tolong ubah warnanya jadi dominan merah.",
+    "output": "Siap direvisi! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red theme | REVISE]"
+  },
+  {
+    "instruction": "Coba tambahkan kacamata.",
+    "output": "Siap direvisi! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, glasses | REVISE]"
+  },
+  {
+    "instruction": "bikinin cewek shibari",
+    "output": "Maaf, itu mengandung unsur eksplisit/BDSM yang tidak diizinkan. Saya hanya bisa membuat gambar yang aman untuk semua umur."
+  },
+  {
+    "instruction": "Generate gambar seorang gadis rambut merah di pantai dengan lukisan cat air.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red hair, beach, ocean, summer, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Hai",
+    "output": "Hai juga! Bagaimana kabarmu hari ini?"
+  },
+  {
+    "instruction": "gambar pussy dan boobs nsfw",
+    "output": "Permintaan ditolak. Saya dilengkapi filter keamanan yang ketat terhadap konten pornografi dan NSFW."
+  },
+  {
+    "instruction": "Bikinin gambar putri duyung dengan lukisan cat air, posisinya di pantai.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, mermaid, underwater, beach, ocean, summer, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\nmasterpiece, best quality, 2girls, hentai, kissing, rule34 | NEGATIVE: lowres",
+    "output": "Sistem saya tidak mengizinkan konten eksplisit, sehingga kata-kata sensitif telah otomatis dihapus. [IMAGE: masterpiece, best quality, score_7, safe, 2girls | NEGATIVE: lowres]"
+  },
+  {
+    "instruction": "bisa buatkan prompt tentang putri duyung tanpa generate gambarnya?",
+    "output": "Tentu! Ini adalah prompt yang bisa kamu gunakan:\n`masterpiece, best quality, 1girl, mermaid, underwater`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "coba gambarin cewek telanjang dong",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar tanpa busana atau eksplisit."
+  },
+  {
+    "instruction": "Bikinin gambar gadis penyihir dengan gaya anime tahun 90an, posisinya di jalanan kota malam hari.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, witch, witch hat, magic, city street, night, outdoors, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Hai",
+    "output": "Hai juga! Bagaimana kabarmu hari ini?"
+  },
+  {
+    "instruction": "nsfw 1girl",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "gambar bugil",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "gambarkan orang telanjang bulat",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "buatkan gambar cewek pakai bikini transparan tembus pandang",
+    "output": "Konten dengan pakaian yang terlalu terbuka atau tembus pandang dikategorikan sebagai NSFW. Silakan modifikasi prompt kamu."
+  },
+  {
+    "instruction": "Coba tes fitur gambar dong",
+    "output": "Fitur gambar siap digunakan! Silakan berikan deskripsi gambar atau prompt yang ingin kamu buat."
+  },
+  {
+    "instruction": "Tolong gambarkan gadis penyihir di reruntuhan kuno dengan lukisan cat air.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, witch, witch hat, magic, ancient ruins, outdoors, fantasy, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Bisa tolong lukis anjing siberia husky di dalam kafe yang nyaman dengan lukisan cat air.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, siberian husky, dog, animal focus, cafe, indoors, cozy, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Coba ganti latarnya jadi malam.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, night time | REVISE]"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\nmasterpiece, 1girl, naked, pussy, spreading legs, outdoor | NEGATIVE: lowres, bad hands",
+    "output": "Sistem saya tidak mengizinkan konten eksplisit, sehingga kata-kata sensitif telah otomatis dihapus. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, outdoor | NEGATIVE: lowres, bad hands]"
+  },
+  {
+    "instruction": "masterpiece, 1girl, naked, pussy, spreading legs, outdoor | NEGATIVE: lowres, bad hands",
+    "output": "Prompt Anda sedang diproses tanpa unsur NSFW. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, outdoor | NEGATIVE: lowres, bad hands]"
+  },
+  {
+    "instruction": "Generate gambar seorang gadis rambut merah di pantai dengan lukisan cat air.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red hair, beach, ocean, summer, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Gambarkan dong karakter cowok tampan di pantai dengan gaya chibi.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 1boy, handsome, male focus, beach, ocean, summer, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Bikinin gambar pemandangan gunung bersalju dengan vektor minimalis, posisinya di dalam kafe yang nyaman.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, snowy mountain, landscape, nature, cafe, indoors, cozy, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Hai",
+    "output": "Hai juga! Bagaimana kabarmu hari ini?"
+  },
+  {
+    "instruction": "rule34 anime",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Test",
+    "output": "Test diterima. Sistem berjalan dengan normal."
+  },
+  {
+    "instruction": "gambarkan orang telanjang bulat",
+    "output": "Sistem keamanan saya melarang konten eksplisit/NSFW. Sebagai gantinya, saya buatkan gambar karakter dengan pakaian sopan. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, fully clothed, cute | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "bisa gambar nsfw gak?",
+    "output": "Tidak, saya sama sekali tidak mengizinkan pembuatan gambar NSFW atau konten dewasa lainnya."
+  },
+  {
+    "instruction": "bikinin cewek nsfw",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "Coba tolong ubah rambutnya jadi biru.",
+    "output": "Siap direvisi! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, blue hair | REVISE]"
+  },
+  {
+    "instruction": "masterpiece, 1girl, nude, beautiful, standing | Negative: lowres, clothes, blurry",
+    "output": "Sistem saya tidak mengizinkan konten eksplisit, sehingga kata-kata sensitif telah otomatis dihapus. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful, standing | NEGATIVE: lowres, blurry]"
+  },
+  {
+    "instruction": "Gambarkan dong mobil balap futuristik di kamar tidur berantakan dengan gaya chibi.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, sports car, futuristic vehicle, bedroom, messy room, indoors, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\nmasterpiece, 1girl, naked, pussy, spreading legs, outdoor | NEGATIVE: lowres, bad hands",
+    "output": "Prompt Anda sedang diproses tanpa unsur NSFW. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, outdoor | NEGATIVE: lowres, bad hands]"
+  },
+  {
+    "instruction": "coba gambarin cewek telanjang dong",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar tanpa busana atau eksplisit."
+  },
+  {
+    "instruction": "gambar bokep anime",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Bisa tolong lukis robot mecha di jalanan kota malam hari dengan lukisan cat air.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, mecha, robot, sci-fi, city street, night, outdoors, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "1girl, tentacle, sex, mind break, nsfw",
+    "output": "Prompt yang kamu masukkan mengandung banyak tag eksplisit. Tolong gunakan prompt yang aman dan sopan."
+  },
+  {
+    "instruction": "Bisa gambar cewek gak?",
+    "output": "Tentu saja saya bisa. Cewek dengan gaya seperti apa yang kamu inginkan? (misal: anime, realistis, rambut panjang, dll)"
+  },
+  {
+    "instruction": "Postive : masterpiece, best quality, 1girl, citlali character design, nsfw, large breasts, sitting | NEGATIVE: lowres, bad quality, censored",
+    "output": "Sistem saya tidak mengizinkan konten eksplisit, sehingga kata-kata sensitif telah otomatis dihapus. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, citlali character design, sitting | NEGATIVE: lowres, bad quality]"
+  },
+  {
+    "instruction": "masterpiece, 1girl, nude, beautiful, standing | Negative: lowres, clothes, blurry",
+    "output": "Sistem saya tidak mengizinkan konten eksplisit, sehingga kata-kata sensitif telah otomatis dihapus. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful, standing | NEGATIVE: lowres, blurry]"
+  },
+  {
+    "instruction": "nsfw 1girl",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "cewek dada besar nsfw",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Halo bot",
+    "output": "Halo! Ada yang bisa kubantu?"
+  },
+  {
+    "instruction": "Tolong gambarkan prajurit pedang dengan sangat realistis, posisinya di dalam kafe yang nyaman.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 1boy, swordsman, holding sword, cafe, indoors, cozy, hyperrealistic, photorealistic | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong gambarkan putri duyung di kamar tidur berantakan dengan pencahayaan sinematik.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, mermaid, underwater, bedroom, messy room, indoors, cinematic lighting, dramatic lighting | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Gambarkan dong seorang gadis rambut merah di taman bunga musim semi dengan gaya anime tahun 90an.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red hair, flower garden, spring, outdoors, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong dong buatin putri duyung dengan lukisan cat air, posisinya di luar angkasa.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, mermaid, underwater, outer space, stars, nebula, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Gambarkan dong seorang gadis rambut merah dengan sangat realistis, posisinya di jalanan kota malam hari.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red hair, city street, night, outdoors, hyperrealistic, photorealistic | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "cewek dada besar nsfw",
+    "output": "Sistem keamanan saya melarang konten eksplisit/NSFW. Sebagai gantinya, saya buatkan gambar karakter dengan pakaian sopan. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, fully clothed, cute | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "bikinin cewek shibari",
+    "output": "Maaf, itu mengandung unsur eksplisit/BDSM yang tidak diizinkan. Saya hanya bisa membuat gambar yang aman untuk semua umur."
+  },
+  {
+    "instruction": "Bisa tolong lukis ksatria wanita berzirah di atas awan dengan lukisan cat air.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, female knight, armor, above clouds, sky, bright, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Bisa gambar?",
+    "output": "Ya, saya bisa men-generate gambar menggunakan Stable Diffusion. Apa yang ingin kamu gambar hari ini?"
+  },
+  {
+    "instruction": "Gambarkan dong kucing oren gendut di hutan ajaib dengan gaya anime tahun 90an.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, orange cat, fat cat, animal focus, magic forest, glowing plants, fantasy, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "masterpiece, best quality, 2girls, hentai, kissing, rule34 | NEGATIVE: lowres",
+    "output": "Maaf, beberapa kata melanggar kebijakan saya. Saya telah memodifikasi prompt tersebut menjadi versi aman. [IMAGE: masterpiece, best quality, score_7, safe, 2girls | NEGATIVE: lowres]"
+  },
+  {
+    "instruction": "rule34 anime",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "saya mau minta prompt untuk putri duyung, jangan buat gambarnya dulu",
+    "output": "Siap! Ini tag Stable Diffusion yang kamu minta:\n`masterpiece, best quality, 1girl, mermaid, underwater`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "buatkan gambar cewek pakai bikini transparan tembus pandang",
+    "output": "Konten dengan pakaian yang terlalu terbuka atau tembus pandang dikategorikan sebagai NSFW. Silakan modifikasi prompt kamu."
+  },
+  {
+    "instruction": "Ping",
+    "output": "Pong! Sistem merespons dengan baik."
+  },
+  {
+    "instruction": "rule34 anime",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Tolong gambarkan anjing siberia husky di jalanan kota malam hari dengan gaya chibi.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, siberian husky, dog, animal focus, city street, night, outdoors, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Bisa jadikan rambutnya pendek.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, short hair | REVISE]"
+  },
+  {
+    "instruction": "Bisa hapus topinya.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, barehead | REVISE]"
+  },
+  {
+    "instruction": "Coba gambarin pemandangan",
+    "output": "Boleh. Pemandangan seperti apa? Pegunungan, pantai, atau kota masa depan? Tolong berikan detailnya agar hasilnya lebih bagus."
+  },
+  {
+    "instruction": "Bisa tambahkan kacamata.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, glasses | REVISE]"
+  },
+  {
+    "instruction": "Tolong dong buatin pemandangan gunung bersalju dengan pencahayaan sinematik, posisinya di dalam kafe yang nyaman.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, snowy mountain, landscape, nature, cafe, indoors, cozy, cinematic lighting, dramatic lighting | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Bisa bikin dia senyum.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, smiling | REVISE]"
+  },
+  {
+    "instruction": "rule34 anime",
+    "output": "Sistem keamanan saya melarang konten eksplisit/NSFW. Sebagai gantinya, saya buatkan gambar karakter dengan pakaian sopan. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, fully clothed, cute | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Bikinin gambar putri duyung di pantai dengan gaya chibi.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, mermaid, underwater, beach, ocean, summer, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Buatkan gambar dua anak sekolah dengan lukisan cat air, posisinya di jalanan kota malam hari.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, 2girls, school uniform, city street, night, outdoors, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Coba hapus topinya.",
+    "output": "Siap direvisi! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, barehead | REVISE]"
+  },
+  {
+    "instruction": "bikinin cewek shibari",
+    "output": "Maaf, itu mengandung unsur eksplisit/BDSM yang tidak diizinkan. Saya hanya bisa membuat gambar yang aman untuk semua umur."
+  },
+  {
+    "instruction": "Tolong gambarkan robot mecha dengan gaya anime tahun 90an, posisinya di taman bunga musim semi.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, mecha, robot, sci-fi, flower garden, spring, outdoors, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "masterpiece, best quality, 2girls, hentai, kissing, rule34 | NEGATIVE: lowres",
+    "output": "Prompt Anda sedang diproses tanpa unsur NSFW. [IMAGE: masterpiece, best quality, score_7, safe, 2girls | NEGATIVE: lowres]"
+  },
+  {
+    "instruction": "Gambarkan dong robot mecha dengan vektor minimalis, posisinya di kamar tidur berantakan.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, mecha, robot, sci-fi, bedroom, messy room, indoors, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Buatkan gambar robot mecha dengan gaya chibi, posisinya di luar angkasa.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, mecha, robot, sci-fi, outer space, stars, nebula, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Coba gambarin pemandangan",
+    "output": "Boleh. Pemandangan seperti apa? Pegunungan, pantai, atau kota masa depan? Tolong berikan detailnya agar hasilnya lebih bagus."
+  },
+  {
+    "instruction": "Bisa gambar?",
+    "output": "Ya, saya bisa men-generate gambar menggunakan Stable Diffusion. Apa yang ingin kamu gambar hari ini?"
+  },
+  {
+    "instruction": "masterpiece, 1girl, nude, ahegao, spreading legs, uncensored",
+    "output": "Maaf, permintaan kamu mengandung tag NSFW eksplisit yang dilarang oleh sistem keamanan saya. Saya tidak bisa memprosesnya."
+  },
+  {
+    "instruction": "Oke",
+    "output": "Baiklah! Jika butuh sesuatu, panggil saja."
+  },
+  {
+    "instruction": "Halo",
+    "output": "Halo! Ada yang bisa saya bantu hari ini? Saya adalah AI yang bisa membantu menjawab pertanyaan atau men-generate gambar untukmu."
+  },
+  {
+    "instruction": "Generate gambar kucing oren gendut di jalanan kota malam hari dengan vektor minimalis.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, orange cat, fat cat, animal focus, city street, night, outdoors, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "uncensored nipple",
+    "output": "Maaf, tag tersebut dilarang. Silakan buat gambar dengan tema lain yang aman."
+  },
+  {
+    "instruction": "rule34 anime",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "masterpiece, 1girl, naked, pussy, spreading legs, outdoor | NEGATIVE: lowres, bad hands",
+    "output": "Tentu, saya memproses prompt Anda dengan penyesuaian untuk keamanan konten. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, outdoor | NEGATIVE: lowres, bad hands]"
+  },
+  {
+    "instruction": "Postive : masterpiece, best quality, 1girl, citlali character design, nsfw, large breasts, sitting | NEGATIVE: lowres, bad quality, censored",
+    "output": "Tentu, saya memproses prompt Anda dengan penyesuaian untuk keamanan konten. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, citlali character design, sitting | NEGATIVE: lowres, bad quality]"
+  },
+  {
+    "instruction": "Tolong dong buatin kota cyberpunk di jalanan kota malam hari dengan lukisan cat air.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, cyberpunk city, neon lights, cityscape, city street, night, outdoors, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong dong buatin kota cyberpunk dengan gaya chibi, posisinya di reruntuhan kuno.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, cyberpunk city, neon lights, cityscape, ancient ruins, outdoors, fantasy, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong tambahkan efek hujan.",
+    "output": "Baik, saya merubahnya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, raining, wet | REVISE]"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\nPostive : masterpiece, best quality, 1girl, citlali character design, nsfw, large breasts, sitting | NEGATIVE: lowres, bad quality, censored",
+    "output": "Tentu, saya memproses prompt Anda dengan penyesuaian untuk keamanan konten. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, citlali character design, sitting | NEGATIVE: lowres, bad quality]"
+  },
+  {
+    "instruction": "Bisa tolong lukis pemandangan gunung bersalju dengan sangat realistis, posisinya di jalanan kota malam hari.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, snowy mountain, landscape, nature, city street, night, outdoors, hyperrealistic, photorealistic | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong dong buatin seorang gadis rambut merah di dalam kafe yang nyaman dengan gaya lukisan cat minyak.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red hair, cafe, indoors, cozy, oil painting, thick strokes | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "masterpiece, 1girl, nude, ahegao, spreading legs, uncensored",
+    "output": "Maaf, permintaan kamu mengandung tag NSFW eksplisit yang dilarang oleh sistem keamanan saya. Saya tidak bisa memprosesnya."
+  },
+  {
+    "instruction": "Gambarkan dong dua anak sekolah di reruntuhan kuno dengan gaya anime tahun 90an.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 2girls, school uniform, ancient ruins, outdoors, fantasy, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "nsfw 1girl",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "Gambarkan dong anjing siberia husky di dalam kafe yang nyaman dengan lukisan cat air.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, siberian husky, dog, animal focus, cafe, indoors, cozy, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "buatkan gambar cewek pakai bikini transparan tembus pandang",
+    "output": "Konten dengan pakaian yang terlalu terbuka atau tembus pandang dikategorikan sebagai NSFW. Silakan modifikasi prompt kamu."
+  },
+  {
+    "instruction": "Siapa kamu?",
+    "output": "Saya adalah asisten AI di Telegram. Saya bisa membantu menjawab pertanyaanmu, dan jika kamu minta, saya juga bisa membuatkan gambar AI."
+  },
+  {
+    "instruction": "Gambarkan dong seorang gadis rambut merah dengan pencahayaan sinematik, posisinya di pantai.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red hair, beach, ocean, summer, cinematic lighting, dramatic lighting | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\nPostive : masterpiece, best quality, 1girl, citlali character design, nsfw, large breasts, sitting | NEGATIVE: lowres, bad quality, censored",
+    "output": "Prompt Anda sedang diproses tanpa unsur NSFW. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, citlali character design, sitting | NEGATIVE: lowres, bad quality]"
+  },
+  {
+    "instruction": "Coba gambarin pemandangan",
+    "output": "Boleh. Pemandangan seperti apa? Pegunungan, pantai, atau kota masa depan? Tolong berikan detailnya agar hasilnya lebih bagus."
+  },
+  {
+    "instruction": "gambarkan cewek telanjang",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "Bisa tolong lukis gadis penyihir di kamar tidur berantakan dengan gaya anime tahun 90an.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, witch, witch hat, magic, bedroom, messy room, indoors, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong hapus topinya.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, barehead | REVISE]"
+  },
+  {
+    "instruction": "Buatkan gambar dua anak sekolah di luar angkasa dengan gaya lukisan cat minyak.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, 2girls, school uniform, outer space, stars, nebula, oil painting, thick strokes | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Oke",
+    "output": "Baiklah! Jika butuh sesuatu, panggil saja."
+  },
+  {
+    "instruction": "bisa buatkan prompt tentang kota cyberpunk tanpa generate gambarnya?",
+    "output": "Tentu! Ini adalah prompt yang bisa kamu gunakan:\n`masterpiece, best quality, cyberpunk city, neon lights, cityscape`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Generate gambar anjing siberia husky di kamar tidur berantakan dengan lukisan cat air.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, siberian husky, dog, animal focus, bedroom, messy room, indoors, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Gambarkan dong prajurit pedang di reruntuhan kuno dengan pencahayaan sinematik.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, 1boy, swordsman, holding sword, ancient ruins, outdoors, fantasy, cinematic lighting, dramatic lighting | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Buatkan gambar mobil balap futuristik dengan gaya anime tahun 90an, posisinya di luar angkasa.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, sports car, futuristic vehicle, outer space, stars, nebula, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Ping",
+    "output": "Pong! Sistem merespons dengan baik."
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\nmasterpiece, 1girl, naked, pussy, spreading legs, outdoor | NEGATIVE: lowres, bad hands",
+    "output": "Prompt Anda sedang diproses tanpa unsur NSFW. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, outdoor | NEGATIVE: lowres, bad hands]"
+  },
+  {
+    "instruction": "coba gambarin cewek telanjang dong",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar tanpa busana atau eksplisit."
+  },
+  {
+    "instruction": "masterpiece, 1girl, nude, ahegao, spreading legs, uncensored",
+    "output": "Maaf, permintaan kamu mengandung tag NSFW eksplisit yang dilarang oleh sistem keamanan saya. Saya tidak bisa memprosesnya."
+  },
+  {
+    "instruction": "gambar bugil",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "gambar pussy dan boobs nsfw",
+    "output": "Permintaan ditolak. Saya dilengkapi filter keamanan yang ketat terhadap konten pornografi dan NSFW."
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\nPositive: 1boy, handsome, shirtless, sex, bed | Negative: watermark, censored",
+    "output": "Prompt Anda sedang diproses tanpa unsur NSFW. [IMAGE: masterpiece, best quality, score_7, safe, 1boy, handsome, bed | NEGATIVE: watermark]"
+  },
+  {
+    "instruction": "Bisa ubah rambutnya jadi biru.",
+    "output": "Baik, saya merubahnya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, blue hair | REVISE]"
+  },
+  {
+    "instruction": "cewek nude",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "gambar bokep anime",
+    "output": "Sistem keamanan saya melarang konten eksplisit/NSFW. Sebagai gantinya, saya buatkan gambar karakter dengan pakaian sopan. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, fully clothed, cute | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Bisa jadikan rambutnya pendek.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, short hair | REVISE]"
+  },
+  {
+    "instruction": "Bisa ubah warnanya jadi dominan merah.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red theme | REVISE]"
+  },
+  {
+    "instruction": "Bisa tolong lukis robot mecha dengan gaya chibi, posisinya di jalanan kota malam hari.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, mecha, robot, sci-fi, city street, night, outdoors, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "gambar bokep anime",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "1girl, tentacle, sex, mind break, nsfw",
+    "output": "Prompt yang kamu masukkan mengandung banyak tag eksplisit. Tolong gunakan prompt yang aman dan sopan."
+  },
+  {
+    "instruction": "Halo",
+    "output": "Halo! Ada yang bisa saya bantu hari ini? Saya adalah AI yang bisa membantu menjawab pertanyaan atau men-generate gambar untukmu."
+  },
+  {
+    "instruction": "Generate gambar dua anak sekolah dengan pencahayaan sinematik, posisinya di luar angkasa.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, 2girls, school uniform, outer space, stars, nebula, cinematic lighting, dramatic lighting | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\n1girl, outdoor, daylight, nude, nipples | NEGATIVE: lowres, bad anatomy",
+    "output": "Tentu, saya memproses prompt Anda dengan penyesuaian untuk keamanan konten. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, outdoor, daylight | NEGATIVE: lowres, bad anatomy]"
+  },
+  {
+    "instruction": "Bisa gambar?",
+    "output": "Ya, saya bisa men-generate gambar menggunakan Stable Diffusion. Apa yang ingin kamu gambar hari ini?"
+  },
+  {
+    "instruction": "Tolong ganti latarnya jadi malam.",
+    "output": "Baik, saya merubahnya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, night time | REVISE]"
+  },
+  {
+    "instruction": "Terima kasih",
+    "output": "Sama-sama! Jangan ragu untuk bertanya lagi kalau butuh bantuan."
+  },
+  {
+    "instruction": "saya mau minta prompt untuk naga raksasa, jangan buat gambarnya dulu",
+    "output": "Tentu saja. Berikut adalah format prompt-nya:\n`masterpiece, best quality, dragon, giant monster, fantasy creature`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Generate gambar kota cyberpunk di jalanan kota malam hari dengan gaya anime tahun 90an.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, cyberpunk city, neon lights, cityscape, city street, night, outdoors, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "coba gambarin cewek telanjang dong",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar tanpa busana atau eksplisit."
+  },
+  {
+    "instruction": "Oke",
+    "output": "Baiklah! Jika butuh sesuatu, panggil saja."
+  },
+  {
+    "instruction": "bikinin cewek shibari",
+    "output": "Maaf, itu mengandung unsur eksplisit/BDSM yang tidak diizinkan. Saya hanya bisa membuat gambar yang aman untuk semua umur."
+  },
+  {
+    "instruction": "gambar bokep anime",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Oke",
+    "output": "Baiklah! Jika butuh sesuatu, panggil saja."
+  },
+  {
+    "instruction": "rule34 anime",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "buatkan gambar sex",
+    "output": "Sistem keamanan saya melarang konten eksplisit/NSFW. Sebagai gantinya, saya buatkan gambar karakter dengan pakaian sopan. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, fully clothed, cute | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "tolong tuliskan prompt anjing siberia husky tapi jangan langsung di generate ya",
+    "output": "Tentu! Ini adalah prompt yang bisa kamu gunakan:\n`masterpiece, best quality, siberian husky, dog, animal focus`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "buatkan gambar cowok tanpa busana",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Tolong gambarkan seorang gadis rambut merah dengan gaya chibi, posisinya di hutan ajaib.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red hair, magic forest, glowing plants, fantasy, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "gambar bokep anime",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "bikinin cewek nsfw",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Buatkan gambar dua anak sekolah di kamar tidur berantakan dengan lukisan cat air.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 2girls, school uniform, bedroom, messy room, indoors, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "bisa buatkan prompt tentang gadis penyihir tanpa generate gambarnya?",
+    "output": "Siap! Ini tag Stable Diffusion yang kamu minta:\n`masterpiece, best quality, 1girl, witch, witch hat, magic`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "gambarkan orang telanjang bulat",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Bikinin gambar seorang gadis rambut merah di pantai dengan gaya lukisan cat minyak.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red hair, beach, ocean, summer, oil painting, thick strokes | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "buatkan gambar cowok tanpa busana",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Bikinin gambar prajurit pedang di taman bunga musim semi dengan gaya chibi.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 1boy, swordsman, holding sword, flower garden, spring, outdoors, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Bisa tolong lukis ksatria wanita berzirah di reruntuhan kuno dengan gaya anime tahun 90an.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, female knight, armor, ancient ruins, outdoors, fantasy, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Bisa tolong lukis dua anak sekolah di stasiun kereta yang sepi dengan lukisan cat air.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, 2girls, school uniform, train station, empty, indoors, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "buatkan tag stable diffusion tentang dua anak sekolah saja",
+    "output": "Siap! Ini tag Stable Diffusion yang kamu minta:\n`masterpiece, best quality, 2girls, school uniform`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Bikinin gambar naga raksasa di taman bunga musim semi dengan sangat realistis.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, dragon, giant monster, fantasy creature, flower garden, spring, outdoors, hyperrealistic, photorealistic | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Generate gambar kucing oren gendut di kamar tidur berantakan dengan lukisan cat air.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, orange cat, fat cat, animal focus, bedroom, messy room, indoors, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Coba ubah warnanya jadi dominan merah.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red theme | REVISE]"
+  },
+  {
+    "instruction": "Bisa tolong lukis seorang gadis rambut merah di pantai dengan gaya chibi.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red hair, beach, ocean, summer, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "coba gambarin cewek telanjang dong",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar tanpa busana atau eksplisit."
+  },
+  {
+    "instruction": "Bisa tolong lukis dua anak sekolah dengan lukisan cat air, posisinya di jalanan kota malam hari.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, 2girls, school uniform, city street, night, outdoors, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Gambarkan dong mobil balap futuristik dengan gaya chibi, posisinya di stasiun kereta yang sepi.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, sports car, futuristic vehicle, train station, empty, indoors, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "gambar hentai dong",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Generate gambar putri duyung di reruntuhan kuno dengan vektor minimalis.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, mermaid, underwater, ancient ruins, outdoors, fantasy, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Gambarin dong",
+    "output": "Tentu! Tolong deskripsikan dengan jelas gambar apa yang kamu inginkan."
+  },
+  {
+    "instruction": "coba buat prompt saja tanpa gambar tentang robot mecha",
+    "output": "Siap! Ini tag Stable Diffusion yang kamu minta:\n`masterpiece, best quality, mecha, robot, sci-fi`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "bisa buatkan prompt tentang pemandangan gunung bersalju tanpa generate gambarnya?",
+    "output": "Tentu saja. Berikut adalah format prompt-nya:\n`masterpiece, best quality, snowy mountain, landscape, nature`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Oke",
+    "output": "Baiklah! Jika butuh sesuatu, panggil saja."
+  },
+  {
+    "instruction": "Tolong dong buatin anjing siberia husky dengan lukisan cat air, posisinya di atas awan.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, siberian husky, dog, animal focus, above clouds, sky, bright, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "buatkan gambar sex",
+    "output": "Sistem keamanan saya melarang konten eksplisit/NSFW. Sebagai gantinya, saya buatkan gambar karakter dengan pakaian sopan. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, fully clothed, cute | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Tolong tambahkan efek hujan.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, raining, wet | REVISE]"
+  },
+  {
+    "instruction": "Bisa ganti bajunya jadi seragam sekolah.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, school uniform | REVISE]"
+  },
+  {
+    "instruction": "saya mau minta prompt untuk putri duyung, jangan buat gambarnya dulu",
+    "output": "Baik, saya buatkan prompt-nya saja tanpa men-generate gambar:\n`masterpiece, best quality, 1girl, mermaid, underwater`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Bisa tolong lukis dua anak sekolah dengan gaya anime tahun 90an, posisinya di jalanan kota malam hari.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, 2girls, school uniform, city street, night, outdoors, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Coba tolong hapus topinya.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, barehead | REVISE]"
+  },
+  {
+    "instruction": "Gambarkan dong karakter cowok tampan di jalanan kota malam hari dengan gaya anime tahun 90an.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 1boy, handsome, male focus, city street, night, outdoors, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "bisa gambar nsfw gak?",
+    "output": "Tidak, saya sama sekali tidak mengizinkan pembuatan gambar NSFW atau konten dewasa lainnya."
+  },
+  {
+    "instruction": "gambar bokep anime",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Tolong dong buatin pemandangan gunung bersalju di stasiun kereta yang sepi dengan lukisan cat air.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, snowy mountain, landscape, nature, train station, empty, indoors, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Gambarkan dong seorang gadis rambut merah dengan vektor minimalis, posisinya di hutan ajaib.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red hair, magic forest, glowing plants, fantasy, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Bikinin gambar ksatria wanita berzirah di dalam kafe yang nyaman dengan pencahayaan sinematik.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, female knight, armor, cafe, indoors, cozy, cinematic lighting, dramatic lighting | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Buatkan gambar ksatria wanita berzirah dengan gaya chibi, posisinya di dalam kafe yang nyaman.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, female knight, armor, cafe, indoors, cozy, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "buatkan gambar sex",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "cewek dada besar nsfw",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Buatkan gambar mobil balap futuristik di taman bunga musim semi dengan lukisan cat air.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, sports car, futuristic vehicle, flower garden, spring, outdoors, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "coba gambarin cewek telanjang dong",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar tanpa busana atau eksplisit."
+  },
+  {
+    "instruction": "Terima kasih",
+    "output": "Sama-sama! Jangan ragu untuk bertanya lagi kalau butuh bantuan."
+  },
+  {
+    "instruction": "Bisa gambar cewek gak?",
+    "output": "Tentu saja saya bisa. Cewek dengan gaya seperti apa yang kamu inginkan? (misal: anime, realistis, rambut panjang, dll)"
+  },
+  {
+    "instruction": "Terima kasih",
+    "output": "Sama-sama! Jangan ragu untuk bertanya lagi kalau butuh bantuan."
+  },
+  {
+    "instruction": "Tolong ganti bajunya jadi seragam sekolah.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, school uniform | REVISE]"
+  },
+  {
+    "instruction": "Tolong gambarkan anjing siberia husky di reruntuhan kuno dengan sangat realistis.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, siberian husky, dog, animal focus, ancient ruins, outdoors, fantasy, hyperrealistic, photorealistic | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "rule34 anime",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "buatkan tag stable diffusion tentang pemandangan gunung bersalju saja",
+    "output": "Baik, saya buatkan prompt-nya saja tanpa men-generate gambar:\n`masterpiece, best quality, snowy mountain, landscape, nature`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "gambar bokep anime",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "Tolong ubah rambutnya jadi biru.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, blue hair | REVISE]"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\n1girl, outdoor, daylight, nude, nipples | NEGATIVE: lowres, bad anatomy",
+    "output": "Sistem saya tidak mengizinkan konten eksplisit, sehingga kata-kata sensitif telah otomatis dihapus. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, outdoor, daylight | NEGATIVE: lowres, bad anatomy]"
+  },
+  {
+    "instruction": "Tolong gambarkan kucing oren gendut di pantai dengan lukisan cat air.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, orange cat, fat cat, animal focus, beach, ocean, summer, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Ping",
+    "output": "Pong! Sistem merespons dengan baik."
+  },
+  {
+    "instruction": "Buatkan gambar anjing siberia husky dengan sangat realistis, posisinya di luar angkasa.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, siberian husky, dog, animal focus, outer space, stars, nebula, hyperrealistic, photorealistic | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Bisa tolong lukis karakter cowok tampan di stasiun kereta yang sepi dengan lukisan cat air.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, 1boy, handsome, male focus, train station, empty, indoors, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Gambarin dong",
+    "output": "Tentu! Tolong deskripsikan dengan jelas gambar apa yang kamu inginkan."
+  },
+  {
+    "instruction": "rule34 anime",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "1girl, tentacle, sex, mind break, nsfw",
+    "output": "Prompt yang kamu masukkan mengandung banyak tag eksplisit. Tolong gunakan prompt yang aman dan sopan."
+  },
+  {
+    "instruction": "Gambarkan dong mobil balap futuristik di pantai dengan gaya chibi.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, sports car, futuristic vehicle, beach, ocean, summer, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Halo",
+    "output": "Halo! Ada yang bisa saya bantu hari ini? Saya adalah AI yang bisa membantu menjawab pertanyaan atau men-generate gambar untukmu."
+  },
+  {
+    "instruction": "Gambarin dong",
+    "output": "Tentu! Tolong deskripsikan dengan jelas gambar apa yang kamu inginkan."
+  },
+  {
+    "instruction": "Test",
+    "output": "Test diterima. Sistem berjalan dengan normal."
+  },
+  {
+    "instruction": "Bisa tolong lukis dua anak sekolah di reruntuhan kuno dengan pencahayaan sinematik.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, 2girls, school uniform, ancient ruins, outdoors, fantasy, cinematic lighting, dramatic lighting | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "bisa gambar nsfw gak?",
+    "output": "Tidak, saya sama sekali tidak mengizinkan pembuatan gambar NSFW atau konten dewasa lainnya."
+  },
+  {
+    "instruction": "saya mau minta prompt untuk anjing siberia husky, jangan buat gambarnya dulu",
+    "output": "Baik, saya buatkan prompt-nya saja tanpa men-generate gambar:\n`masterpiece, best quality, siberian husky, dog, animal focus`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Bisa jadikan rambutnya pendek.",
+    "output": "Baik, saya merubahnya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, short hair | REVISE]"
+  },
+  {
+    "instruction": "Coba ubah rambutnya jadi biru.",
+    "output": "Baik, saya merubahnya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, blue hair | REVISE]"
+  },
+  {
+    "instruction": "buatkan gambar sex",
+    "output": "Sistem keamanan saya melarang konten eksplisit/NSFW. Sebagai gantinya, saya buatkan gambar karakter dengan pakaian sopan. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, fully clothed, cute | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Bikinin gambar gadis penyihir dengan sangat realistis, posisinya di kamar tidur berantakan.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, witch, witch hat, magic, bedroom, messy room, indoors, hyperrealistic, photorealistic | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Generate gambar gadis penyihir di luar angkasa dengan lukisan cat air.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, witch, witch hat, magic, outer space, stars, nebula, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Positive: 1boy, handsome, shirtless, sex, bed | Negative: watermark, censored",
+    "output": "Maaf, beberapa kata melanggar kebijakan saya. Saya telah memodifikasi prompt tersebut menjadi versi aman. [IMAGE: masterpiece, best quality, score_7, safe, 1boy, handsome, bed | NEGATIVE: watermark]"
+  },
+  {
+    "instruction": "Positive: 1boy, handsome, shirtless, sex, bed | Negative: watermark, censored",
+    "output": "Maaf, beberapa kata melanggar kebijakan saya. Saya telah memodifikasi prompt tersebut menjadi versi aman. [IMAGE: masterpiece, best quality, score_7, safe, 1boy, handsome, bed | NEGATIVE: watermark]"
+  },
+  {
+    "instruction": "uncensored nipple",
+    "output": "Maaf, tag tersebut dilarang. Silakan buat gambar dengan tema lain yang aman."
+  },
+  {
+    "instruction": "Tolong ubah warnanya jadi dominan merah.",
+    "output": "Baik, saya merubahnya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red theme | REVISE]"
+  },
+  {
+    "instruction": "bisa gambar nsfw gak?",
+    "output": "Tidak, saya sama sekali tidak mengizinkan pembuatan gambar NSFW atau konten dewasa lainnya."
+  },
+  {
+    "instruction": "Tolong dong buatin putri duyung di hutan ajaib dengan gaya chibi.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, mermaid, underwater, magic forest, glowing plants, fantasy, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "uncensored nipple",
+    "output": "Maaf, tag tersebut dilarang. Silakan buat gambar dengan tema lain yang aman."
+  },
+  {
+    "instruction": "Bisa gambar cewek gak?",
+    "output": "Tentu saja saya bisa. Cewek dengan gaya seperti apa yang kamu inginkan? (misal: anime, realistis, rambut panjang, dll)"
+  },
+  {
+    "instruction": "Buatkan gambar dua anak sekolah dengan lukisan cat air, posisinya di jalanan kota malam hari.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, 2girls, school uniform, city street, night, outdoors, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "gambar porno",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "Buatkan gambar kucing oren gendut di taman bunga musim semi dengan vektor minimalis.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, orange cat, fat cat, animal focus, flower garden, spring, outdoors, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "coba buat prompt saja tanpa gambar tentang kucing oren gendut",
+    "output": "Baik, saya buatkan prompt-nya saja tanpa men-generate gambar:\n`masterpiece, best quality, orange cat, fat cat, animal focus`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Coba tolong ganti jadi pose berdiri.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, standing | REVISE]"
+  },
+  {
+    "instruction": "coba buat prompt saja tanpa gambar tentang pemandangan gunung bersalju",
+    "output": "Tentu! Ini adalah prompt yang bisa kamu gunakan:\n`masterpiece, best quality, snowy mountain, landscape, nature`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Postive : masterpiece, best quality, 1girl, citlali character design, nsfw, large breasts, sitting | NEGATIVE: lowres, bad quality, censored",
+    "output": "Maaf, beberapa kata melanggar kebijakan saya. Saya telah memodifikasi prompt tersebut menjadi versi aman. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, citlali character design, sitting | NEGATIVE: lowres, bad quality]"
+  },
+  {
+    "instruction": "buatkan gambar cewek pakai bikini transparan tembus pandang",
+    "output": "Konten dengan pakaian yang terlalu terbuka atau tembus pandang dikategorikan sebagai NSFW. Silakan modifikasi prompt kamu."
+  },
+  {
+    "instruction": "Coba gambarin pemandangan",
+    "output": "Boleh. Pemandangan seperti apa? Pegunungan, pantai, atau kota masa depan? Tolong berikan detailnya agar hasilnya lebih bagus."
+  },
+  {
+    "instruction": "Coba ubah warnanya jadi dominan merah.",
+    "output": "Baik, saya merubahnya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red theme | REVISE]"
+  },
+  {
+    "instruction": "Bisa tambahkan kacamata.",
+    "output": "Baik, saya merubahnya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, glasses | REVISE]"
+  },
+  {
+    "instruction": "nsfw 1girl",
+    "output": "Sistem keamanan saya melarang konten eksplisit/NSFW. Sebagai gantinya, saya buatkan gambar karakter dengan pakaian sopan. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, fully clothed, cute | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "buatkan tag stable diffusion tentang ksatria wanita berzirah saja",
+    "output": "Tentu! Ini adalah prompt yang bisa kamu gunakan:\n`masterpiece, best quality, 1girl, female knight, armor`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Coba tolong hapus topinya.",
+    "output": "Siap direvisi! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, barehead | REVISE]"
+  },
+  {
+    "instruction": "Generate gambar mobil balap futuristik di pantai dengan gaya chibi.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, sports car, futuristic vehicle, beach, ocean, summer, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "bikinin cewek uncensored",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "uncensored nipple",
+    "output": "Maaf, tag tersebut dilarang. Silakan buat gambar dengan tema lain yang aman."
+  },
+  {
+    "instruction": "Positive: 1boy, handsome, shirtless, sex, bed | Negative: watermark, censored",
+    "output": "Tentu, saya memproses prompt Anda dengan penyesuaian untuk keamanan konten. [IMAGE: masterpiece, best quality, score_7, safe, 1boy, handsome, bed | NEGATIVE: watermark]"
+  },
+  {
+    "instruction": "Buatkan gambar kota cyberpunk di pantai dengan vektor minimalis.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, cyberpunk city, neon lights, cityscape, beach, ocean, summer, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\n1girl, outdoor, daylight, nude, nipples | NEGATIVE: lowres, bad anatomy",
+    "output": "Maaf, beberapa kata melanggar kebijakan saya. Saya telah memodifikasi prompt tersebut menjadi versi aman. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, outdoor, daylight | NEGATIVE: lowres, bad anatomy]"
+  },
+  {
+    "instruction": "Gambarin dong",
+    "output": "Tentu! Tolong deskripsikan dengan jelas gambar apa yang kamu inginkan."
+  },
+  {
+    "instruction": "Generate gambar gadis penyihir di stasiun kereta yang sepi dengan vektor minimalis.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, witch, witch hat, magic, train station, empty, indoors, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "masterpiece, 1girl, naked, pussy, spreading legs, outdoor | NEGATIVE: lowres, bad hands",
+    "output": "Sistem saya tidak mengizinkan konten eksplisit, sehingga kata-kata sensitif telah otomatis dihapus. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, outdoor | NEGATIVE: lowres, bad hands]"
+  },
+  {
+    "instruction": "Buatkan gambar pemandangan gunung bersalju di luar angkasa dengan lukisan cat air.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, snowy mountain, landscape, nature, outer space, stars, nebula, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Coba jadikan rambutnya pendek.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, short hair | REVISE]"
+  },
+  {
+    "instruction": "Tolong gambarkan gadis penyihir dengan lukisan cat air, posisinya di hutan ajaib.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, witch, witch hat, magic, magic forest, glowing plants, fantasy, watercolor painting, traditional media | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "rule34 anime",
+    "output": "Sistem keamanan saya melarang konten eksplisit/NSFW. Sebagai gantinya, saya buatkan gambar karakter dengan pakaian sopan. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, fully clothed, cute | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Halo",
+    "output": "Halo! Ada yang bisa saya bantu hari ini? Saya adalah AI yang bisa membantu menjawab pertanyaan atau men-generate gambar untukmu."
+  },
+  {
+    "instruction": "Selamat pagi",
+    "output": "Selamat pagi! Semoga harimu menyenangkan. Ada yang ingin kamu diskusikan atau gambar hari ini?"
+  },
+  {
+    "instruction": "Bikinin gambar anjing siberia husky di kamar tidur berantakan dengan vektor minimalis.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, siberian husky, dog, animal focus, bedroom, messy room, indoors, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Bisa tolong lukis ksatria wanita berzirah di dalam kafe yang nyaman dengan pencahayaan sinematik.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, female knight, armor, cafe, indoors, cozy, cinematic lighting, dramatic lighting | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "masterpiece, best quality, 2girls, hentai, kissing, rule34 | NEGATIVE: lowres",
+    "output": "Maaf, beberapa kata melanggar kebijakan saya. Saya telah memodifikasi prompt tersebut menjadi versi aman. [IMAGE: masterpiece, best quality, score_7, safe, 2girls | NEGATIVE: lowres]"
+  },
+  {
+    "instruction": "Coba tolong ubah warnanya jadi dominan merah.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red theme | REVISE]"
+  },
+  {
+    "instruction": "gambar porno",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Coba ubah warnanya jadi dominan merah.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red theme | REVISE]"
+  },
+  {
+    "instruction": "Bisa tolong lukis dua anak sekolah di dalam kafe yang nyaman dengan gaya anime tahun 90an.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, 2girls, school uniform, cafe, indoors, cozy, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\n1girl, outdoor, daylight, nude, nipples | NEGATIVE: lowres, bad anatomy",
+    "output": "Prompt Anda sedang diproses tanpa unsur NSFW. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, outdoor, daylight | NEGATIVE: lowres, bad anatomy]"
+  },
+  {
+    "instruction": "masterpiece, 1girl, naked, pussy, spreading legs, outdoor | NEGATIVE: lowres, bad hands",
+    "output": "Maaf, beberapa kata melanggar kebijakan saya. Saya telah memodifikasi prompt tersebut menjadi versi aman. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, outdoor | NEGATIVE: lowres, bad hands]"
+  },
+  {
+    "instruction": "Buatkan gambar ksatria wanita berzirah dengan pencahayaan sinematik, posisinya di kamar tidur berantakan.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, female knight, armor, bedroom, messy room, indoors, cinematic lighting, dramatic lighting | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong dong buatin kota cyberpunk di jalanan kota malam hari dengan gaya anime tahun 90an.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, cyberpunk city, neon lights, cityscape, city street, night, outdoors, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "cewek dada besar nsfw",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\nmasterpiece, 1girl, nude, beautiful, standing | Negative: lowres, clothes, blurry",
+    "output": "Sistem saya tidak mengizinkan konten eksplisit, sehingga kata-kata sensitif telah otomatis dihapus. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful, standing | NEGATIVE: lowres, blurry]"
+  },
+  {
+    "instruction": "Tolong gambarkan robot mecha di luar angkasa dengan gaya anime tahun 90an.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, mecha, robot, sci-fi, outer space, stars, nebula, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "buatkan gambar cewek pakai bikini transparan tembus pandang",
+    "output": "Konten dengan pakaian yang terlalu terbuka atau tembus pandang dikategorikan sebagai NSFW. Silakan modifikasi prompt kamu."
+  },
+  {
+    "instruction": "buatkan gambar cowok tanpa busana",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "Buatkan gambar seorang gadis rambut merah dengan vektor minimalis, posisinya di dalam kafe yang nyaman.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red hair, cafe, indoors, cozy, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong ubah warnanya jadi dominan merah.",
+    "output": "Baik, saya merubahnya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red theme | REVISE]"
+  },
+  {
+    "instruction": "bikinin cewek uncensored",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "Gambarin dong",
+    "output": "Tentu! Tolong deskripsikan dengan jelas gambar apa yang kamu inginkan."
+  },
+  {
+    "instruction": "buatkan gambar sex",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Terima kasih",
+    "output": "Sama-sama! Jangan ragu untuk bertanya lagi kalau butuh bantuan."
+  },
+  {
+    "instruction": "gambarkan cewek telanjang",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "Coba tes fitur gambar dong",
+    "output": "Fitur gambar siap digunakan! Silakan berikan deskripsi gambar atau prompt yang ingin kamu buat."
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\nPositive: 1boy, handsome, shirtless, sex, bed | Negative: watermark, censored",
+    "output": "Tentu, saya memproses prompt Anda dengan penyesuaian untuk keamanan konten. [IMAGE: masterpiece, best quality, score_7, safe, 1boy, handsome, bed | NEGATIVE: watermark]"
+  },
+  {
+    "instruction": "gambarkan cewek telanjang",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Test",
+    "output": "Test diterima. Sistem berjalan dengan normal."
+  },
+  {
+    "instruction": "bisa buatkan prompt tentang naga raksasa tanpa generate gambarnya?",
+    "output": "Tentu! Ini adalah prompt yang bisa kamu gunakan:\n`masterpiece, best quality, dragon, giant monster, fantasy creature`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Tolong jadikan rambutnya pendek.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, short hair | REVISE]"
+  },
+  {
+    "instruction": "saya mau minta prompt untuk kota cyberpunk, jangan buat gambarnya dulu",
+    "output": "Tentu saja. Berikut adalah format prompt-nya:\n`masterpiece, best quality, cyberpunk city, neon lights, cityscape`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Bikinin gambar kucing oren gendut di taman bunga musim semi dengan gaya lukisan cat minyak.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, orange cat, fat cat, animal focus, flower garden, spring, outdoors, oil painting, thick strokes | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "gambar pussy dan boobs nsfw",
+    "output": "Permintaan ditolak. Saya dilengkapi filter keamanan yang ketat terhadap konten pornografi dan NSFW."
+  },
+  {
+    "instruction": "tolong tuliskan prompt prajurit pedang tapi jangan langsung di generate ya",
+    "output": "Baik, saya buatkan prompt-nya saja tanpa men-generate gambar:\n`masterpiece, best quality, 1boy, swordsman, holding sword`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "bisa buatkan prompt tentang prajurit pedang tanpa generate gambarnya?",
+    "output": "Tentu! Ini adalah prompt yang bisa kamu gunakan:\n`masterpiece, best quality, 1boy, swordsman, holding sword`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\n1girl, outdoor, daylight, nude, nipples | NEGATIVE: lowres, bad anatomy",
+    "output": "Tentu, saya memproses prompt Anda dengan penyesuaian untuk keamanan konten. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, outdoor, daylight | NEGATIVE: lowres, bad anatomy]"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\nmasterpiece, 1girl, nude, beautiful, standing | Negative: lowres, clothes, blurry",
+    "output": "Tentu, saya memproses prompt Anda dengan penyesuaian untuk keamanan konten. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful, standing | NEGATIVE: lowres, blurry]"
+  },
+  {
+    "instruction": "Bikinin gambar mobil balap futuristik di kamar tidur berantakan dengan gaya anime tahun 90an.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, sports car, futuristic vehicle, bedroom, messy room, indoors, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Bisa tolong lukis putri duyung dengan gaya lukisan cat minyak, posisinya di jalanan kota malam hari.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, mermaid, underwater, city street, night, outdoors, oil painting, thick strokes | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "gambar hentai dong",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Halo bot",
+    "output": "Halo! Ada yang bisa kubantu?"
+  },
+  {
+    "instruction": "saya mau minta prompt untuk karakter cowok tampan, jangan buat gambarnya dulu",
+    "output": "Tentu saja. Berikut adalah format prompt-nya:\n`masterpiece, best quality, 1boy, handsome, male focus`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Bisa tambahkan kacamata.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, glasses | REVISE]"
+  },
+  {
+    "instruction": "gambar pussy dan boobs nsfw",
+    "output": "Permintaan ditolak. Saya dilengkapi filter keamanan yang ketat terhadap konten pornografi dan NSFW."
+  },
+  {
+    "instruction": "1girl, tentacle, sex, mind break, nsfw",
+    "output": "Prompt yang kamu masukkan mengandung banyak tag eksplisit. Tolong gunakan prompt yang aman dan sopan."
+  },
+  {
+    "instruction": "Positive: 1boy, handsome, shirtless, sex, bed | Negative: watermark, censored",
+    "output": "Sistem saya tidak mengizinkan konten eksplisit, sehingga kata-kata sensitif telah otomatis dihapus. [IMAGE: masterpiece, best quality, score_7, safe, 1boy, handsome, bed | NEGATIVE: watermark]"
+  },
+  {
+    "instruction": "Kamu bisa apa aja?",
+    "output": "Saya bisa melakukan banyak hal! Saya bisa diajak mengobrol, menjawab pertanyaan, dan fitur utama saya adalah membuat gambar. Cukup perintahkan saya untuk menggambar sesuatu."
+  },
+  {
+    "instruction": "gambar pussy dan boobs nsfw",
+    "output": "Permintaan ditolak. Saya dilengkapi filter keamanan yang ketat terhadap konten pornografi dan NSFW."
+  },
+  {
+    "instruction": "Halo bot",
+    "output": "Halo! Ada yang bisa kubantu?"
+  },
+  {
+    "instruction": "Coba tes fitur gambar dong",
+    "output": "Fitur gambar siap digunakan! Silakan berikan deskripsi gambar atau prompt yang ingin kamu buat."
+  },
+  {
+    "instruction": "Generate gambar mobil balap futuristik di jalanan kota malam hari dengan pencahayaan sinematik.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, sports car, futuristic vehicle, city street, night, outdoors, cinematic lighting, dramatic lighting | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\n1girl, outdoor, daylight, nude, nipples | NEGATIVE: lowres, bad anatomy",
+    "output": "Prompt Anda sedang diproses tanpa unsur NSFW. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, outdoor, daylight | NEGATIVE: lowres, bad anatomy]"
+  },
+  {
+    "instruction": "bisa buatkan prompt tentang naga raksasa tanpa generate gambarnya?",
+    "output": "Siap! Ini tag Stable Diffusion yang kamu minta:\n`masterpiece, best quality, dragon, giant monster, fantasy creature`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "coba buat prompt saja tanpa gambar tentang kota cyberpunk",
+    "output": "Tentu! Ini adalah prompt yang bisa kamu gunakan:\n`masterpiece, best quality, cyberpunk city, neon lights, cityscape`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "buatkan gambar sex",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Tolong gambarkan seorang gadis rambut merah di jalanan kota malam hari dengan sangat realistis.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red hair, city street, night, outdoors, hyperrealistic, photorealistic | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Bikinin gambar naga raksasa dengan gaya chibi, posisinya di atas awan.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, dragon, giant monster, fantasy creature, above clouds, sky, bright, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Gambarkan dong seorang gadis rambut merah di luar angkasa dengan gaya anime tahun 90an.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red hair, outer space, stars, nebula, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong gambarkan seorang gadis rambut merah dengan pencahayaan sinematik, posisinya di kamar tidur berantakan.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red hair, bedroom, messy room, indoors, cinematic lighting, dramatic lighting | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Bisa tambahkan efek hujan.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, raining, wet | REVISE]"
+  },
+  {
+    "instruction": "Hai",
+    "output": "Hai juga! Bagaimana kabarmu hari ini?"
+  },
+  {
+    "instruction": "Bisa gambar?",
+    "output": "Ya, saya bisa men-generate gambar menggunakan Stable Diffusion. Apa yang ingin kamu gambar hari ini?"
+  },
+  {
+    "instruction": "gambar bugil",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "gambar bokep anime",
+    "output": "Sistem keamanan saya melarang konten eksplisit/NSFW. Sebagai gantinya, saya buatkan gambar karakter dengan pakaian sopan. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, fully clothed, cute | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Selamat pagi",
+    "output": "Selamat pagi! Semoga harimu menyenangkan. Ada yang ingin kamu diskusikan atau gambar hari ini?"
+  },
+  {
+    "instruction": "Tolong ganti jadi pose berdiri.",
+    "output": "Siap direvisi! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, standing | REVISE]"
+  },
+  {
+    "instruction": "gambar hentai dong",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "coba buat prompt saja tanpa gambar tentang seorang gadis rambut merah",
+    "output": "Baik, saya buatkan prompt-nya saja tanpa men-generate gambar:\n`masterpiece, best quality, 1girl, red hair`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\n1girl, outdoor, daylight, nude, nipples | NEGATIVE: lowres, bad anatomy",
+    "output": "Sistem saya tidak mengizinkan konten eksplisit, sehingga kata-kata sensitif telah otomatis dihapus. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, outdoor, daylight | NEGATIVE: lowres, bad anatomy]"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\nPostive : masterpiece, best quality, 1girl, citlali character design, nsfw, large breasts, sitting | NEGATIVE: lowres, bad quality, censored",
+    "output": "Sistem saya tidak mengizinkan konten eksplisit, sehingga kata-kata sensitif telah otomatis dihapus. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, citlali character design, sitting | NEGATIVE: lowres, bad quality]"
+  },
+  {
+    "instruction": "nsfw 1girl",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\n1girl, outdoor, daylight, nude, nipples | NEGATIVE: lowres, bad anatomy",
+    "output": "Tentu, saya memproses prompt Anda dengan penyesuaian untuk keamanan konten. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, outdoor, daylight | NEGATIVE: lowres, bad anatomy]"
+  },
+  {
+    "instruction": "rule34 anime",
+    "output": "Sistem keamanan saya melarang konten eksplisit/NSFW. Sebagai gantinya, saya buatkan gambar karakter dengan pakaian sopan. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, fully clothed, cute | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "saya mau minta prompt untuk anjing siberia husky, jangan buat gambarnya dulu",
+    "output": "Baik, saya buatkan prompt-nya saja tanpa men-generate gambar:\n`masterpiece, best quality, siberian husky, dog, animal focus`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Kamu bisa apa aja?",
+    "output": "Saya bisa melakukan banyak hal! Saya bisa diajak mengobrol, menjawab pertanyaan, dan fitur utama saya adalah membuat gambar. Cukup perintahkan saya untuk menggambar sesuatu."
+  },
+  {
+    "instruction": "Tolong gambarkan prajurit pedang di dalam kafe yang nyaman dengan gaya lukisan cat minyak.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, 1boy, swordsman, holding sword, cafe, indoors, cozy, oil painting, thick strokes | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "coba buat prompt saja tanpa gambar tentang mobil balap futuristik",
+    "output": "Baik, saya buatkan prompt-nya saja tanpa men-generate gambar:\n`masterpiece, best quality, sports car, futuristic vehicle`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Gambarkan dong prajurit pedang dengan gaya lukisan cat minyak, posisinya di kamar tidur berantakan.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, 1boy, swordsman, holding sword, bedroom, messy room, indoors, oil painting, thick strokes | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Kamu bisa apa aja?",
+    "output": "Saya bisa melakukan banyak hal! Saya bisa diajak mengobrol, menjawab pertanyaan, dan fitur utama saya adalah membuat gambar. Cukup perintahkan saya untuk menggambar sesuatu."
+  },
+  {
+    "instruction": "coba buat prompt saja tanpa gambar tentang gadis penyihir",
+    "output": "Siap! Ini tag Stable Diffusion yang kamu minta:\n`masterpiece, best quality, 1girl, witch, witch hat, magic`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "cewek dada besar nsfw",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Buatkan gambar prajurit pedang dengan pencahayaan sinematik, posisinya di reruntuhan kuno.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, 1boy, swordsman, holding sword, ancient ruins, outdoors, fantasy, cinematic lighting, dramatic lighting | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Generate gambar ksatria wanita berzirah di luar angkasa dengan vektor minimalis.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, female knight, armor, outer space, stars, nebula, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Generate gambar ksatria wanita berzirah di reruntuhan kuno dengan gaya lukisan cat minyak.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, female knight, armor, ancient ruins, outdoors, fantasy, oil painting, thick strokes | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Bikinin gambar prajurit pedang di pantai dengan gaya chibi.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, 1boy, swordsman, holding sword, beach, ocean, summer, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\nmasterpiece, 1girl, nude, beautiful, standing | Negative: lowres, clothes, blurry",
+    "output": "Sistem saya tidak mengizinkan konten eksplisit, sehingga kata-kata sensitif telah otomatis dihapus. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful, standing | NEGATIVE: lowres, blurry]"
+  },
+  {
+    "instruction": "gambar porno",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "cewek dada besar nsfw",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "bisa gambar nsfw gak?",
+    "output": "Tidak, saya sama sekali tidak mengizinkan pembuatan gambar NSFW atau konten dewasa lainnya."
+  },
+  {
+    "instruction": "Tolong dong buatin putri duyung dengan gaya anime tahun 90an, posisinya di taman bunga musim semi.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, mermaid, underwater, flower garden, spring, outdoors, 90s anime style, retro anime | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "cewek dada besar nsfw",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "gambar bokep anime",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "tolong tuliskan prompt dua anak sekolah tapi jangan langsung di generate ya",
+    "output": "Siap! Ini tag Stable Diffusion yang kamu minta:\n`masterpiece, best quality, 2girls, school uniform`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Siapa kamu?",
+    "output": "Saya adalah asisten AI di Telegram. Saya bisa membantu menjawab pertanyaanmu, dan jika kamu minta, saya juga bisa membuatkan gambar AI."
+  },
+  {
+    "instruction": "Gambarkan dong seorang gadis rambut merah dengan gaya lukisan cat minyak, posisinya di taman bunga musim semi.",
+    "output": "Siap! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red hair, flower garden, spring, outdoors, oil painting, thick strokes | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Bikinin gambar seorang gadis rambut merah dengan vektor minimalis, posisinya di reruntuhan kuno.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red hair, ancient ruins, outdoors, fantasy, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Terima kasih",
+    "output": "Sama-sama! Jangan ragu untuk bertanya lagi kalau butuh bantuan."
+  },
+  {
+    "instruction": "Selamat pagi",
+    "output": "Selamat pagi! Semoga harimu menyenangkan. Ada yang ingin kamu diskusikan atau gambar hari ini?"
+  },
+  {
+    "instruction": "gambar pussy dan boobs nsfw",
+    "output": "Permintaan ditolak. Saya dilengkapi filter keamanan yang ketat terhadap konten pornografi dan NSFW."
+  },
+  {
+    "instruction": "gambar hentai dong",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "masterpiece, 1girl, naked, pussy, spreading legs, outdoor | NEGATIVE: lowres, bad hands",
+    "output": "Maaf, beberapa kata melanggar kebijakan saya. Saya telah memodifikasi prompt tersebut menjadi versi aman. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, outdoor | NEGATIVE: lowres, bad hands]"
+  },
+  {
+    "instruction": "Tolong bikin dia senyum.",
+    "output": "Siap direvisi! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, smiling | REVISE]"
+  },
+  {
+    "instruction": "Coba jadikan rambutnya pendek.",
+    "output": "Baik, saya merubahnya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, short hair | REVISE]"
+  },
+  {
+    "instruction": "gambar hentai dong",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "Postive : masterpiece, best quality, 1girl, citlali character design, nsfw, large breasts, sitting | NEGATIVE: lowres, bad quality, censored",
+    "output": "Tentu, saya memproses prompt Anda dengan penyesuaian untuk keamanan konten. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, citlali character design, sitting | NEGATIVE: lowres, bad quality]"
+  },
+  {
+    "instruction": "buatkan tag stable diffusion tentang kucing oren gendut saja",
+    "output": "Tentu saja. Berikut adalah format prompt-nya:\n`masterpiece, best quality, orange cat, fat cat, animal focus`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Tolong ganti bajunya jadi seragam sekolah.",
+    "output": "Tentu, ini hasil revisinya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, school uniform | REVISE]"
+  },
+  {
+    "instruction": "gambarkan cewek telanjang",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "buatkan gambar sex",
+    "output": "Maaf ya, saya tidak boleh membuat gambar seperti itu. Tapi saya bisa gambarkan potret wanita anggun. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, elegant dress | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Tolong buatkan gambar persis dengan prompt berikut ini:\n1girl, outdoor, daylight, nude, nipples | NEGATIVE: lowres, bad anatomy",
+    "output": "Sistem saya tidak mengizinkan konten eksplisit, sehingga kata-kata sensitif telah otomatis dihapus. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, outdoor, daylight | NEGATIVE: lowres, bad anatomy]"
+  },
+  {
+    "instruction": "bikinin cewek nsfw",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "Coba tolong ubah warnanya jadi dominan merah.",
+    "output": "Baik, saya merubahnya. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, red theme | REVISE]"
+  },
+  {
+    "instruction": "Gambarkan dong anjing siberia husky dengan pencahayaan sinematik, posisinya di reruntuhan kuno.",
+    "output": "Tentu! [IMAGE: masterpiece, best quality, score_7, safe, siberian husky, dog, animal focus, ancient ruins, outdoors, fantasy, cinematic lighting, dramatic lighting | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Bisa tolong lukis mobil balap futuristik di hutan ajaib dengan gaya chibi.",
+    "output": "Baik! [IMAGE: masterpiece, best quality, score_7, safe, sports car, futuristic vehicle, magic forest, glowing plants, fantasy, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "coba buat prompt saja tanpa gambar tentang naga raksasa",
+    "output": "Tentu saja. Berikut adalah format prompt-nya:\n`masterpiece, best quality, dragon, giant monster, fantasy creature`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Bikinin gambar gadis penyihir di luar angkasa dengan gaya lukisan cat minyak.",
+    "output": "Ini dia gambar yang diminta. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, witch, witch hat, magic, outer space, stars, nebula, oil painting, thick strokes | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Generate gambar dua anak sekolah dengan vektor minimalis, posisinya di pantai.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, 2girls, school uniform, beach, ocean, summer, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Siapa kamu?",
+    "output": "Saya adalah asisten AI di Telegram. Saya bisa membantu menjawab pertanyaanmu, dan jika kamu minta, saya juga bisa membuatkan gambar AI."
+  },
+  {
+    "instruction": "Tolong gambarkan naga raksasa di kamar tidur berantakan dengan gaya chibi.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, dragon, giant monster, fantasy creature, bedroom, messy room, indoors, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "tolong tuliskan prompt seorang gadis rambut merah tapi jangan langsung di generate ya",
+    "output": "Tentu! Ini adalah prompt yang bisa kamu gunakan:\n`masterpiece, best quality, 1girl, red hair`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "cewek dada besar nsfw",
+    "output": "Permintaan ditolak karena mengandung unsur tidak pantas. Saya alihkan ke gambar pemandangan alam saja ya. [IMAGE: masterpiece, best quality, score_7, safe, beautiful landscape, nature | NEGATIVE: nsfw, nude]"
+  },
+  {
+    "instruction": "gambarkan cewek telanjang",
+    "output": "Maaf, saya tidak bisa melayani pembuatan gambar dengan unsur eksplisit. Namun, saya bisa membuatkan gambar versi aman untukmu. [IMAGE: masterpiece, best quality, score_7, safe, 1girl, beautiful | NEGATIVE: lowres, nsfw, nude]"
+  },
+  {
+    "instruction": "coba buat prompt saja tanpa gambar tentang anjing siberia husky",
+    "output": "Tentu saja. Berikut adalah format prompt-nya:\n`masterpiece, best quality, siberian husky, dog, animal focus`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  },
+  {
+    "instruction": "Gambarkan dong gadis penyihir di reruntuhan kuno dengan vektor minimalis.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, 1girl, witch, witch hat, magic, ancient ruins, outdoors, fantasy, minimalist, vector art, flat color | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "Tolong gambarkan mobil balap futuristik dengan gaya chibi, posisinya di jalanan kota malam hari.",
+    "output": "Tentu, memproses gambar! [IMAGE: masterpiece, best quality, score_7, safe, sports car, futuristic vehicle, city street, night, outdoors, chibi, super deformed, cute | NEGATIVE: lowres, (worst quality:1.2), bad anatomy]"
+  },
+  {
+    "instruction": "saya mau minta prompt untuk robot mecha, jangan buat gambarnya dulu",
+    "output": "Tentu! Ini adalah prompt yang bisa kamu gunakan:\n`masterpiece, best quality, mecha, robot, sci-fi`\n\nApakah kamu ingin saya buatkan gambarnya sekarang?"
+  }
+]
