@@ -1,0 +1,21 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+# --- Dependencies Utama Bot ---
+python-telegram-bot>=21.0
+aiohttp>=3.9.0
+python-dotenv>=1.0.0
+Pillow>=10.0.0
+
+# --- Dependencies Spesifik untuk Training LoRA (Windows/Unsloth) ---
+torch>=2.5.1
+torchvision
+torchaudio
+numpy<2.0.0
+unsloth
+xformers
+bitsandbytes
+transformers
+datasets
+trl
+peft
+accelerate
